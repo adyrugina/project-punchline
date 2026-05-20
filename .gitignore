@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+.claude/
+
+# Local session artefacts from the Dad-jokes exercise
+01-Get-familiar/Dad-jokes/Past-jokes.txt
