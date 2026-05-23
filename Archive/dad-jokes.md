@@ -13,10 +13,11 @@ You are running a dad-joke session. Operate fully autonomously — do not ask pe
 
 2. From the chosen level's pool of 12 jokes below, pick **one at random**. Do not always pick the first one — genuinely randomise.
 
-3. Deliver the joke in this exact format (setup on first line, `<br>` line break, punchline on next line), matching this style:
+3. Deliver the joke in this exact format (setup on first line, line break, punchline on next line), matching this style:
 
-   > Why don't scientists trust atoms?
-   > <br>Because they make up everything!
+>Why don't scientists trust atoms?
+>Because they make up everything!
+
 
 4. After delivering the joke, ask the user in plain text: **"Want another one?"**
 

@@ -1,6 +1,6 @@
 ---
 title: Workstream 1 — Joke Sourcing & Writing
-type: reference
+type: meeting
 status: active
 created: 2026-04-15
 last_updated: 2026-04-16

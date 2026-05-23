@@ -1,6 +1,6 @@
 ---
 title: Project Punchline — Kickoff
-type: reference
+type: meeting
 status: active
 created: 2026-04-08
 last_updated: 2026-04-09

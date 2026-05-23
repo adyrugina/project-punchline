@@ -1,6 +1,6 @@
 ---
 title: Workstream 2 — Audience Testing & Quality
-type: reference
+type: meeting
 status: active
 created: 2026-04-22
 last_updated: 2026-04-23
