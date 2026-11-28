@@ -200,7 +200,7 @@ We have actual human writers. The "Ask the Writers' Room" feature is what separa
 **Time-To-Groan (TTG):**
 - **Definition:** Time from joke idea to first audience delivery, across the company
 - **Current:** 14 days
-- **Target (per [[../Project-Punchline-Brief]]):** 7 days
+- **Target (per [[project-punchline-brief-v1.0]]):** 7 days
 
 ---
 
@@ -311,11 +311,11 @@ As the Punchline Platform PM, you're working on:
 
 ## Where to read more
 
-- [[Company-Overview]] — context, mission, OKRs
-- [[Competitive-Landscape]] — who we're up against
-- [[Glossary-of-terms]] — GPM, EBR, DJI, all the acronyms
-- [[../Project-Punchline-Brief]] — internal transformation programme
-- [[../User-research/User-Research-Plan]] — current user research
+- [[company-overview]] — context, mission, OKRs
+- [[competitive-landscape]] — who we're up against
+- [[maven/claude-code-fundamentals/Project-Punchline/GLOSSARY]] — GPM, EBR, DJI, all the acronyms
+- [[project-punchline-brief-v1.0]] — internal transformation programme
+- [[maven/claude-code-fundamentals/Project-Punchline/user-research/user-research-plan]] — current user research
 
 ---
 

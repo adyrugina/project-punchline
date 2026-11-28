@@ -34,15 +34,15 @@
 - Weekly workplan
 - User feedback / engagement to date
 - Subscription telemetry walkthrough with Punch Analytics
-- The three active Q1 projects (see [[Company-context/Product-Overview#Active Product Projects (2026)]])
+- The three active Q1 projects (see [[product-overview#Active Product Projects (2026)]])
 
 ### Reading order (recommended)
 
-1. [[Company-context/Company-Overview]] — what Dad Jokes Co. is and where it's going
-2. [[Company-context/Product-Overview]] — the Punchline Platform in depth
-3. [[Company-context/Competitive-Landscape]] — who we compete with
-4. [[Project-Punchline-Brief]] — the company-wide transformation programme
-5. [[User-research/User-Research-Plan]] — active user research, plus the six recent dad interviews
+1. [[company-overview]] — what Dad Jokes Co. is and where it's going
+2. [[product-overview]] — the Punchline Platform in depth
+3. [[competitive-landscape]] — who we compete with
+4. [[project-punchline-brief-v1.0]] — the company-wide transformation programme
+5. [[maven/claude-code-fundamentals/Project-Punchline/user-research/user-research-plan]] — active user research, plus the six recent dad interviews
 
 Spend Week 1 reading. Spend Week 2 meeting people.
 
@@ -75,7 +75,7 @@ Spend Week 1 reading. Spend Week 2 meeting people.
 - **Bridget Henley** (Punch Analytics) — for GPM/EBR dashboards.
 - **Miranda Cavendish** (Quality & Cringe Control) — for sign-off rules and how to avoid being a bottleneck.
 
-Full org chart in [[Company-context/Employee-Directory]].
+Full org chart in [[maven/claude-code-fundamentals/Project-Punchline/PEOPLE]].
 
 ---
 
@@ -83,16 +83,16 @@ Full org chart in [[Company-context/Employee-Directory]].
 
 The Dad Jokes Co. company context lives in dedicated files. Read them in this order:
 
-- [[Company-context/Company-Overview]] — background, mission, OKRs, your role
-- [[Company-context/Product-Overview]] — what the Punchline Platform is and where it's going
-- [[Company-context/Competitive-Landscape]] — Pun & Done Inc., Giggle Direct, joke books, AI generators
-- [[Company-context/Employee-Directory]] — who's who and reporting lines
-- [[Company-context/Glossary-of-terms]] — GPM, EBR, DJI, and the rest of the acronym soup
+- [[company-overview]] — background, mission, OKRs, your role
+- [[product-overview]] — what the Punchline Platform is and where it's going
+- [[competitive-landscape]] — Pun & Done Inc., Giggle Direct, joke books, AI generators
+- [[maven/claude-code-fundamentals/Project-Punchline/PEOPLE]] — who's who and reporting lines
+- [[maven/claude-code-fundamentals/Project-Punchline/GLOSSARY]] — GPM, EBR, DJI, and the rest of the acronym soup
 
 For active work:
 
-- [[Project-Punchline-Brief]] — the company-wide transformation programme
-- [[User-research/User-Research-Plan]] — current research plan and six recent dad interviews
+- [[project-punchline-brief-v1.0]] — the company-wide transformation programme
+- [[maven/claude-code-fundamentals/Project-Punchline/user-research/user-research-plan]] — current research plan and six recent dad interviews
 
 ---
 

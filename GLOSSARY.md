@@ -7,7 +7,7 @@
 * **CFO** = Chief Finance Officer
 * **CMO** = Chief Marketing Officer
 * **CRO** = Chief Revenue Officer
-* **MOQ** = Minimum Order Quantity (used for B2B joke bundles)
+* **MOQ** = Minimum Order Quantity
 * **MVP** = Minimum Viable Punchline
 
 ## Joke Mechanics

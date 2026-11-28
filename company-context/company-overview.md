@@ -28,7 +28,7 @@ Dad Jokes Co. writes, tests, and ships dad jokes to a paying audience of dads, g
 | Marketing & Comms | 5 | Daphne Hollerton |
 | Sales & Subscriptions | 4 | Brent Knightley |
 
-Full names and reporting lines: see [[Employee-Directory]].
+Full names and reporting lines: see [[maven/claude-code-fundamentals/Project-Punchline/PEOPLE]].
 
 ---
 
@@ -107,7 +107,7 @@ Full names and reporting lines: see [[Employee-Directory]].
 - **SAM:** £180M — English-speaking dads aged 25–70 in UK / US / AU / NZ
 - **SOM:** £35M — dads who already pay for digital content subscriptions and have kids under 18
 
-Competitor analysis: see [[Competitive-Landscape]].
+Competitor analysis: see [[competitive-landscape]].
 
 ---
 
@@ -115,9 +115,9 @@ Competitor analysis: see [[Competitive-Landscape]].
 
 ### Q1–Q2 Focus
 
-1. **Project Punchline.** Internal transformation of the joke-creation process. Faster, cheaper, better-tested. Sponsored by the CEO. See [[Project-Punchline-Brief]].
+1. **Project Punchline.** Internal transformation of the joke-creation process. Faster, cheaper, better-tested. Sponsored by the CEO. See [[project-punchline-brief-v1.0]].
 2. **New Dad activation.** New Dads are 60% of new signups but only 28% activate. Reduce friction with contextual onboarding ("two-year-old, bath time" mode).
-3. **The "I've told this before" log.** The single most-requested feature across user research. See [[../User-research/User-Research-Plan]].
+3. **The "I've told this before" log.** The single most-requested feature across user research. See [[maven/claude-code-fundamentals/Project-Punchline/user-research/user-research-plan]].
 
 ### Q3–Q4 Focus
 
@@ -189,12 +189,12 @@ Competitor analysis: see [[Competitive-Landscape]].
 
 ## Where to read more
 
-- [[Product-Overview]] — what the Punchline Platform is and where it's going
-- [[Competitive-Landscape]] — who we compete with and how we win
-- [[Employee-Directory]] — who's who and reporting lines
-- [[Glossary-of-terms]] — acronyms and jargon
-- [[../Project-Punchline-Brief]] — current transformation programme
-- [[../User-research/User-Research-Plan]] — active user research
+- [[product-overview]] — what the Punchline Platform is and where it's going
+- [[competitive-landscape]] — who we compete with and how we win
+- [[maven/claude-code-fundamentals/Project-Punchline/PEOPLE]] — who's who and reporting lines
+- [[maven/claude-code-fundamentals/Project-Punchline/GLOSSARY]] — acronyms and jargon
+- [[project-punchline-brief-v1.0]] — current transformation programme
+- [[maven/claude-code-fundamentals/Project-Punchline/user-research/user-research-plan]] — active user research
 
 ---
 
